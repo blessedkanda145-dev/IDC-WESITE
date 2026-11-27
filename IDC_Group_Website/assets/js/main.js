@@ -14,7 +14,7 @@
   pageLoader.className = 'site-loader';
   pageLoader.setAttribute('role', 'status');
   pageLoader.setAttribute('aria-live', 'polite');
-  pageLoader.innerHTML = '<img class="site-loader-logo" src="assets/images/idc-logo.png" alt=""><span class="site-loader-spinner" aria-hidden="true"></span><span class="site-loader-label">Investment Drive Corporation</span><span class="site-loader-caption">Preparing your experience</span>';
+  pageLoader.innerHTML = '<img class="site-loader-logo" src="assets/images/idc-logo-circular.png" alt=""><span class="site-loader-spinner" aria-hidden="true"></span><span class="site-loader-label">Investment Drive Corporation</span><span class="site-loader-caption">Preparing your experience</span>';
   document.body.prepend(pageLoader);
 
   let loaderDismissed = false;
